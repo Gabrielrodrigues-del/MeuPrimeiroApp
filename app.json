@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Meu Contador de Metas",
+    "slug": "meu-contador-de-metas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "br.com.curso.meucontador",
+      "versionCode": 1
+    },
+    "ios": {
+      "bundleIdentifier": "br.com.curso.meucontador",
+      "buildNumber": "1"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "4417c349-9d9a-453b-8130-8fe4df31fbac"
+      }
+    },
+    "owner": "misterioso099"
+  }
+}
